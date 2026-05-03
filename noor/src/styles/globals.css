@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #054D3D;
+  --color-primary-light: #0A6B56;
+  --color-primary-hover: #043E31;
+  --color-primary-dark: #022E24;
+  --color-accent: #D4AF37;
+  --color-accent-light: #E8C84A;
+
+  /* Light Theme */
+  --color-bg: #FDFBF7;
+  --color-bg-secondary: #F3F0E9;
+  --color-card: #FFFFFF;
+  --color-card-hover: #F9FAFB;
+  --color-text: #1F2937;
+  --color-text-muted: #6B7280;
+  --color-border: #E5E7EB;
+  --color-success: #34d399;
+  --color-shadow: rgba(0, 0, 0, 0.05);
+
+  --color-sidebar-bg: #054D3D;
+  --color-sidebar-text: #FFFFFF;
+  --color-sidebar-active: #0A6B56;
+
+  --font-quran: 'Amiri Quran', serif;
+  --font-ui: 'Cairo', sans-serif;
+  --radius-card: 20px;
+  --radius-btn: 14px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  --color-primary: #34d399;
+  --color-primary-light: #6ee7b7;
+  --color-primary-hover: #10b981;
+  --color-primary-dark: #059669;
+
+  --color-bg: #06110D;
+  --color-bg-secondary: #0A1C14;
+  --color-card: #0D2118;
+  --color-card-hover: #11291F;
+  --color-text: #F0FDF4;
+  --color-text-muted: #9CA3AF;
+  --color-border: #173629;
+  --color-shadow: rgba(0, 0, 0, 0.4);
+
+  --color-sidebar-bg: #03100B;
+  --color-sidebar-text: #F0FDF4;
+  --color-sidebar-active: #0A1C14;
+}
+
+/* Base */
+body {
+  font-family: var(--font-ui);
+  background: var(--color-bg);
+  color: var(--color-text);
+  direction: rtl;
+  transition: background var(--transition), color var(--transition);
+}
+
+/* Quran text */
+.quran-text {
+  font-family: var(--font-quran);
+  font-size: clamp(22px, 4vw, 30px);
+  line-height: 2.4;
+}
+
+/* Tajweed colors */
+.tajweed-red {
+  color: #E53935;
+}
+
+.tajweed-green {
+  color: #43A047;
+}
+
+.tajweed-blue {
+  color: #1E88E5;
+}
+
+.tajweed-purple {
+  color: #8E24AA;
+}
+
+.tajweed-orange {
+  color: #FB8C00;
+}
+
+.tajweed-teal {
+  color: #00897B;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px var(--color-shadow);
+}
+
+/* Button styles */
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-btn);
+  transition: background var(--transition);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-accent {
+  background: var(--color-accent);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-btn);
+  transition: background var(--transition);
+}
+
+.btn-accent:hover {
+  background: var(--color-accent-light);
+}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('Quran Json/quran.json','r',encoding='utf-8'\\)\\); print\\(type\\(d\\)\\); print\\(list\\(d.keys\\(\\)\\) if isinstance\\(d,dict\\) else 'list len: '+str\\(len\\(d\\)\\)\\); print\\(json.dumps\\(d[0] if isinstance\\(d,list\\) else '', ensure_ascii=False\\)[:500]\\)\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\('Quran Json/quran.json','r',encoding='utf-8'\\)\\); print\\(type\\(d\\)\\); print\\(list\\(d.keys\\(\\)\\) if isinstance\\(d,dict\\) else 'list len: '+str\\(len\\(d\\)\\)\\); print\\(json.dumps\\(d[0] if isinstance\\(d,list\\) else '', ensure_ascii=False\\)[:500]\\)\")",
+      "Bash(npm -v)",
+      "Bash(npm --version)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(cp quran_data/tajweed_aya/*.json noor/src/data/quran_data/tajweed_aya/)",
+      "Bash(cp quran_data/word_eerab/*.json noor/src/data/quran_data/word_eerab/)",
+      "Bash(cp quran_data/word_tasreef/*.json noor/src/data/quran_data/word_tasreef/)",
+      "Bash(cp hadiths_json/bukhari_books/arabic/*.json noor/src/data/hadiths/bukhari_books/)",
+      "Bash(cp hadiths_json/muslim_books/arabic/*.json noor/src/data/hadiths/muslim_books/)"
+    ]
+  }
+}
